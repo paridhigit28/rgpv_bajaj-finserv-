@@ -1,0 +1,11 @@
+server:
+  port: 8081
+app:
+  name: "Paridhi Choudhary"
+  regNo: "0105CD221050"
+  email: "paridhi@rgpv.com"
+
+  generate-url: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+  submit-url:   "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+
+  autoSend: true
